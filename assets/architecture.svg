@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111C35"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172544"/>
+      <stop offset="100%" stop-color="#101B33"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22D3EE"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#818CF8"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="360" rx="18" fill="url(#bg)"/>
+  <text x="480" y="38" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="20" font-weight="700" text-anchor="middle">Agy Skydive Architecture — Sub-40ms Observe · 27× Batched Act</text>
+
+  <!-- Column 1: Antigravity + MCP -->
+  <rect x="34" y="76" width="230" height="240" rx="14" fill="url(#card1)" stroke="#334155" stroke-width="1.5"/>
+  <text x="149" y="106" fill="#22D3EE" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle">ANTIGRAVITY HOST</text>
+  <rect x="52" y="124" width="194" height="58" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.5"/>
+  <text x="149" y="148" fill="#E2E8F0" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600" text-anchor="middle">Agent + Skill / Rules</text>
+  <text x="149" y="168" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="10.5" text-anchor="middle">SKILL.md · AGENTS.md</text>
+
+  <rect x="52" y="196" width="194" height="62" rx="10" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.6"/>
+  <text x="149" y="220" fill="#E2E8F0" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600" text-anchor="middle">MCP Server (Node ESM)</text>
+  <text x="149" y="240" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="10.5" text-anchor="middle">7 tools · zero deps</text>
+
+  <text x="149" y="294" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="10" text-anchor="middle">Optional: Gemini Live Bridge</text>
+
+  <!-- IPC Arrow -->
+  <line x1="264" y1="227" x2="328" y2="227" stroke="#22D3EE" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="296" y="213" fill="#22D3EE" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" text-anchor="middle">Unix</text>
+  <text x="296" y="248" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="10" text-anchor="middle">~1.3ms</text>
+
+  <!-- Column 2: Native Swift Daemon -->
+  <rect x="334" y="66" width="356" height="260" rx="14" fill="url(#card1)" stroke="url(#cyan)" stroke-width="2"/>
+  <text x="512" y="96" fill="#F8FAFC" font-family="-apple-system, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle">NATIVE SWIFT DAEMON (AgySkydiveDaemon.app)</text>
+
+  <!-- 2x3 module grid -->
+  <rect x="352" y="114" width="152" height="58" rx="9" fill="#0B132B" stroke="#22D3EE" stroke-opacity="0.6"/>
+  <text x="428" y="138" fill="#22D3EE" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">FrameEngine</text>
+  <text x="428" y="156" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="10.5" text-anchor="middle">20 FPS ScreenCaptureKit</text>
+
+  <rect x="520" y="114" width="152" height="58" rx="9" fill="#0B132B" stroke="#22D3EE" stroke-opacity="0.6"/>
+  <text x="596" y="138" fill="#22D3EE" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">AccessibilityEngine</text>
+  <text x="596" y="156" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="10.5" text-anchor="middle">AXUI Semantic Delta</text>
+
+  <rect x="352" y="184" width="152" height="58" rx="9" fill="#0B132B" stroke="#818CF8" stroke-opacity="0.65"/>
+  <text x="428" y="208" fill="#A5B4FC" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">ActionExecutor</text>
+  <text x="428" y="226" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="10.5" text-anchor="middle">Batch + wait_change</text>
+
+  <rect x="520" y="184" width="152" height="58" rx="9" fill="#0B132B" stroke="#34D399" stroke-opacity="0.65"/>
+  <text x="596" y="208" fill="#34D399" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">VoiceEngine</text>
+  <text x="596" y="226" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="10.5" text-anchor="middle">Speech · ⌥Space · 🎤</text>
+
+  <rect x="352" y="254" width="152" height="54" rx="9" fill="#0B132B" stroke="#F59E0B" stroke-opacity="0.7"/>
+  <text x="428" y="277" fill="#FBBF24" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">SafetyMonitor</text>
+  <text x="428" y="294" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="10.5" text-anchor="middle">Mouse Wins · 2×Esc</text>
+
+  <rect x="520" y="254" width="152" height="54" rx="9" fill="#0B132B" stroke="#C084FC" stroke-opacity="0.65"/>
+  <text x="596" y="277" fill="#D8B4FE" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">OverlayHUD</text>
+  <text x="596" y="294" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="10.5" text-anchor="middle">Cursor · Guide · Subtitles</text>
+
+  <!-- Right Arrows to macOS -->
+  <line x1="690" y1="196" x2="740" y2="196" stroke="#818CF8" stroke-width="2.5" marker-end="url(#arrowPurple)"/>
+
+  <!-- Column 3: macOS -->
+  <rect x="746" y="76" width="180" height="240" rx="14" fill="url(#card1)" stroke="#334155" stroke-width="1.5"/>
+  <text x="836" y="106" fill="#A5B4FC" font-family="-apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle">macOS SYSTEM</text>
+  <text x="836" y="142" fill="#E2E8F0" font-family="-apple-system, sans-serif" font-size="12" text-anchor="middle">ScreenCaptureKit</text>
+  <text x="836" y="172" fill="#E2E8F0" font-family="-apple-system, sans-serif" font-size="12" text-anchor="middle">AXUIElement Tree</text>
+  <text x="836" y="202" fill="#E2E8F0" font-family="-apple-system, sans-serif" font-size="12" text-anchor="middle">CGEvent / Tap</text>
+  <text x="836" y="232" fill="#E2E8F0" font-family="-apple-system, sans-serif" font-size="12" text-anchor="middle">Vision OCR (zh/en)</text>
+  <text x="836" y="262" fill="#E2E8F0" font-family="-apple-system, sans-serif" font-size="12" text-anchor="middle">Apple Speech</text>
+  <text x="836" y="292" fill="#E2E8F0" font-family="-apple-system, sans-serif" font-size="12" text-anchor="middle">AppKit Overlays</text>
+</svg>

@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Compiled native daemon binary (build locally with ./native/build.sh)
+bin/
+
+# Logs & temp files
+*.log
+*.sock
+/tmp/

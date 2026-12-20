@@ -1,0 +1,15 @@
+{
+  "name": "agy-skydive",
+  "displayName": "Agy Skydive",
+  "version": "1.0.0",
+  "description": "Real-time macOS computer-use engine for Antigravity inspired by OpenAI Skydive: continuous ScreenCaptureKit live frame ring buffer, sub-40ms AXUI semantic delta maps, 27x batched action execution, visual teaching overlays, and Your-Mouse-Wins + Double-Esc safety.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Antigravity Local"
+  },
+  "suggestedPrompts": [
+    "检查 Agy Skydive 状态与 macOS 权限，并开启实时看屏流",
+    "用 Skydive 教学模式在屏幕上高亮标注当前窗口的主要操作按钮",
+    "用 Skydive 极速批处理模式帮我在 macOS 桌面完成多步操作"
+  ]
+}

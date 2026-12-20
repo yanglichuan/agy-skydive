@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "skydive": {
+      "command": "/opt/homebrew/bin/node",
+      "args": [
+        "${PLUGIN_ROOT}/server/mcp-server.mjs"
+      ],
+      "tools": {
+        "skydive_status": {
+          "eager": true
+        },
+        "skydive_observe": {
+          "eager": true
+        },
+        "skydive_act": {
+          "eager": true
+        },
+        "skydive_annotate": {
+          "eager": true
+        },
+        "skydive_voice": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

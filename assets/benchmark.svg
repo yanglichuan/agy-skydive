@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111C35"/>
+    </linearGradient>
+    <linearGradient id="barFast" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="260" rx="16" fill="url(#bg2)"/>
+  <text x="440" y="36" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700" text-anchor="middle">5-Step Task Latency: Legacy CUA Loop vs. Agy Skydive (Measured)</text>
+
+  <!-- Row 1: Legacy -->
+  <text x="40" y="88" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="13" font-weight="600">Legacy Screenshot-Loop CUA</text>
+  <rect x="260" y="68" width="540" height="30" rx="7" fill="#EF4444" fill-opacity="0.82"/>
+  <text x="530" y="88" fill="#FFFFFF" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700" text-anchor="middle">~27,500 ms (5 × 5.5s turns + Retina PNGs)</text>
+
+  <!-- Row 2: Agy Skydive End-to-End -->
+  <text x="40" y="144" fill="#E2E8F0" font-family="-apple-system, sans-serif" font-size="13" font-weight="600">Agy Skydive (1-turn + batch)</text>
+  <rect x="260" y="124" width="22" height="30" rx="5" fill="url(#barFast)"/>
+  <text x="294" y="144" fill="#22D3EE" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="700">~1,003 ms  (27.4× faster end-to-end)</text>
+
+  <!-- Row 3: Daemon-only 5-step batch -->
+  <text x="40" y="196" fill="#E2E8F0" font-family="-apple-system, sans-serif" font-size="13" font-weight="600">Daemon Batch Execution Only</text>
+  <rect x="260" y="176" width="10" height="30" rx="4" fill="#34D399"/>
+  <text x="282" y="196" fill="#34D399" font-family="ui-monospace, Menlo, monospace" font-size="12.5" font-weight="700">345.6 ms  (~868 actions/min)</text>
+
+  <!-- Footer stats -->
+  <text x="440" y="236" fill="#64748B" font-family="ui-monospace, Menlo, monospace" font-size="11" text-anchor="middle">Warm IPC: 1.3 ms  |  AXUI Delta Observe: 0.8 ms (444 B vs ~4.5 MB PNG)  |  Overlay Render: 0.7 ms</text>
+</svg>
